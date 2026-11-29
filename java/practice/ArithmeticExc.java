@@ -9,6 +9,7 @@ public class ArithmeticExc {
         a = scanner.nextInt();
         System.out.print("Enter the second number (b): ");
         b = scanner.nextInt();
+        scanner.close();
         try {
             int result = a / b; // This will throw ArithmeticException
             System.out.println("Result: " + result);
