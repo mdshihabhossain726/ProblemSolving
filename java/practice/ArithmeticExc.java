@@ -16,5 +16,8 @@ public class ArithmeticExc {
         } catch (ArithmeticException e) {
             System.out.println("Error: Division by zero is not allowed.");
         }
+        finally {
+            System.out.println("Execution completed.");
+        }
     }
 }
