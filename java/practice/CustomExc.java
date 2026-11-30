@@ -20,7 +20,6 @@ class BankAccount {
             System.out.println("Withdrawal successful. New balance: " + balance);
         }
     }
-
     public double getBalance() {
         return balance;
     }
