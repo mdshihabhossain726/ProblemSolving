@@ -24,7 +24,6 @@ public class ComparatorTreeSet {
 
             return result;
         };
-
         TreeSet<Student> students =
                 new TreeSet<>(comp);
 
