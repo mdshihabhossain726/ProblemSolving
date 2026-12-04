@@ -26,7 +26,6 @@ public class ComparatorTreeSet {
         };
         TreeSet<Student> students =
                 new TreeSet<>(comp);
-
         students.add(new Student("Rahim", 75));
         students.add(new Student("Karim", 90));
         students.add(new Student("Shihab", 85));
