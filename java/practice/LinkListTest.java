@@ -12,7 +12,6 @@ public class LinkListTest {
         patients.addFirst("Shihab");
         patients.addLast("Solaiman");
         patients.removeLast();
-
         System.out.println("Patient List:");
         for (String patient : patients) {
             System.out.println(patient);
