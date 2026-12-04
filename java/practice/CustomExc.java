@@ -10,7 +10,6 @@ class BankAccount {
     public BankAccount(double initialBalance) {
         this.balance = initialBalance;
     }
-
     public void withdraw(double amount) throws InsufficientFundsException {
         if (amount > balance) {
             throw new InsufficientFundsException("Insufficient funds for withdrawal of " + amount);
